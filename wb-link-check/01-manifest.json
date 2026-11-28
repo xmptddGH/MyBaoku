@@ -1,0 +1,10 @@
+{
+  "purpose": "WorkBuddy-GitHub read/write round-trip verification",
+  "created_at_utc": "2026-11-28T06:59:20Z",
+  "files": [
+    "README.md",
+    "01-manifest.json",
+    "02-sample.csv"
+  ],
+  "notes": "Public repository. No credentials, personal data, or local paths included."
+}
